@@ -1,6 +1,6 @@
 <div align="center">
 
-# CodexPet
+# CodexCharacter
 
 **پهلوانان · Pahlevanan**
 
@@ -67,7 +67,7 @@ New characters are welcome. Use original artwork or references you have permissi
 3. **Package the pet.** Add `packages/<pet-id>/pet.json` and `packages/<pet-id>/spritesheet.webp`. Use a unique lowercase, hyphenated ID matching the folder name. Follow the [existing manifest](packages/pourya-vali/pet.json) and set `spriteVersionNumber` to `2`.
 4. **Add previews.** Put `idle.gif` and `all-states.mp4` in `previews/<pet-id>/`. Add a character row to this README. Include a contact sheet or a look-loop preview in the PR so reviewers can check the complete atlas.
 5. **Validate and test.** Run the official v2 atlas validator against the final WebP. Check every frame for clipping, transparent padding, direction, stable scale, clean outlines, and a consistent costume. Watch the animation and look loops. Install the package locally and record the Codex version and what you were able to test.
-6. **Open a Pull Request.** Push your branch to your fork, then open a PR against [`tahadavari/CodexPet:main`](https://github.com/tahadavari/CodexPet/compare). Include a short character summary, preview, source credits, validation result, and local test notes.
+6. **Open a Pull Request.** Push your branch to your fork, then open a PR against [`tahadavari/CodexCharacter:main`](https://github.com/tahadavari/CodexCharacter/compare). Include a short character summary, preview, source credits, validation result, and local test notes.
 
 <div dir="rtl">
 
