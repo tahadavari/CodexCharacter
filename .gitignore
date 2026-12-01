@@ -1,0 +1,8 @@
+/runs/
+/references/
+/PROGRESS.md
+/tools/
+**/__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
